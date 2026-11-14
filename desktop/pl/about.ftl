@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Anki to przyjazny w użyciu i inte
 about-anki-is-licensed-under-the-agpl3 = Anki jest udostępnione na licencji AGPL3. Aby dowiedzieć się więcej, przeczytaj plik licencji w dystrybucji z kodem źródłowym.
 about-copied-to-clipboard = Skopiowano do schowka
 about-copy-debug-info = Skopiuj informację diagnostyczną
+about-copyright = Copyright © Anki Software, LLC oraz współtwórcy
 about-if-you-have-contributed-and-are = Jeśli masz swój wkład w program i nie jesteś na liście, zgłoś to.
 about-version = Wersja { $val }
 about-visit-website = <a href='{ $val }'>Odwiedź stronę</a>
