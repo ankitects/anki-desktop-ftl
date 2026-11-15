@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Anki on fiksu ja näppärä aikav�
 about-anki-is-licensed-under-the-agpl3 = Anki on lisensoitu AGPL3-lisenssillä. Katso lisätietoja lähdekoodijakelun lisenssitiedostosta.
 about-copied-to-clipboard = Kopioitu leikepöydälle
 about-copy-debug-info = Kopioi vianmääritystiedot
+about-copyright = Copyright © Anki Software, LLC ja tukijat
 about-if-you-have-contributed-and-are = Jos olet tehnyt työtä Ankin hyväksi, mutta et ole listalla, ota yhteyttä.
 about-version = Versio { $val }
 about-visit-website = <a href='{ $val }'>Käy verkkosivulla</a>
