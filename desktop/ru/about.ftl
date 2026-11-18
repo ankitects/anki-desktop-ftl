@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Anki — это дружелюбн
 about-anki-is-licensed-under-the-agpl3 = Anki распространяется под лицензией AGPL3. Смотрите файл лицензии в дистрибутиве для более точной информации.
 about-copied-to-clipboard = Скопировано в буфер обмена
 about-copy-debug-info = Копировать отладочную информацию
+about-copyright = Авторское право © Anki Software, LLC и участники
 about-if-you-have-contributed-and-are = Если вы внесли свой вклад, но вас нет в этом списке, пожалуйста, свяжитесь с нами.
 about-version = Версия { $val }
 about-visit-website = <a href='{ $val }'>Посетить сайт</a>
