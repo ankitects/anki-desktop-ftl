@@ -27,11 +27,17 @@ qt-misc-manage-note-types = შენიშვნის ტიპების �
 qt-misc-name-exists = სახელი არსებობს.
 qt-misc-non-unicode-text = <non-unicode text>
 qt-misc-optimizing = ოპტიმიზირება...
+qt-misc-unable-to-record =
+    ჩაწერა შეუძლებელია. დარწმუნდით, რომ მიკროფონი შეერთებულია და Anki-ს აქვს უფლება, ის გამოიყენოს.
+    თუ მიკროფონს სხვა პროგრამა იყენებს, შეიძლება, მისმა დახურვამ პრობლემა გადაჭრას.
+    
+    ორიგინალი შეცდომა: { $error }
 qt-misc-please-ensure-a-profile-is-open = დარწმუნდით, რომ პროფილი ღიაა და Anki დაკავებული არაა. შემდეგ კი თავიდან სცადეთ.
 qt-misc-please-select-1-card = (აირჩიეთ 1 ბარათი)
 qt-misc-please-select-a-deck = აირჩიეთ დასტა.
 qt-misc-please-use-fileimport-to-import-this = ამ ფაილის შემოსატანად გამოიყენეთ მენიუ ფაილი->შემოტანა.
 qt-misc-processing = მუშავდება...
+qt-misc-replace-your-collection-with-an-earlier2 = გნებავთ თქვენი კოლექციის ჩანაცვლება უფრო ძველი მარქაფით { $val }-დან?
 qt-misc-revert-to-backup = მარქაფზე დაბრუნება
 # please do not change the quote character, and please only change the font name if you have confirmed the new name is a valid Windows font
 qt-misc-segoe-ui = "Segoe UI"
@@ -50,8 +56,13 @@ qt-misc-unexpected-response-code = მოულოდნელი პასუ�
 qt-misc-would-you-like-to-download-it = გნებავთ მისი გადმოწერა ახლავე?
 qt-misc-downloading-update = მიმდინარეობს განახლების გადმოწერა: { $count }მბ/{ $total }მბ
 qt-misc-your-computers-storage-may-be-full = შეიძლება, თქვენი კომპიუტერის საცავი სავსეა. წაშალეთ ზოგიერთი არასაჭირო ფაილი და კიდევ სცადეთ.
+qt-misc-your-firewall-or-antivirus-program-is = თქვენი ქსელური ფარი ან ანტივირუსი ხელს უშლის Anki-ს, თავის თავს დაუკავშირდეს. შექმენით გამონაკლისი Anki-სთვის.
 qt-misc-error = შეცდომა
+qt-misc-no-temp-folder = გამოყენებადი დროებითი საქაღალდე აღმოჩენილი არაა. დარწმუნდით, რომ საქაღალდე c:\\temp არსებობს, ან გარემოს ცვლადი TEMP სწორ, ჩაწერად საქაღალდეზე მიუთითებს.
+qt-misc-incompatible-video-driver = თქვენი ვიდეოდრაივერი თავსებადი არაა. გაუშვით Anki თავიდან და ის უფრო ნელ, მაგრამ უფრო თავსებად დრაივერზე გადაერთვება.
+qt-misc-error-loading-graphics-driver = '{ $mode }' გრაფიკის დრაივერის ჩატვირთვა ჩავარდა. შემდეგი დრაივერის საცდელად გაუშვით Anki თავიდან. { $context }
 qt-misc-anki-is-running = Anki უკვე გაშვებულია
+qt-misc-if-instance-is-not-responding = თუ Anki-ის გაშვებული ასლი არ პასუხობს, დახურეთ ის თქვენი ამოცანების მმართველით ან გადატვირთეთ კომპიუტერი.
 qt-misc-second =
     { $count ->
         [one] { $count } წამი
