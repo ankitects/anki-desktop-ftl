@@ -1,5 +1,9 @@
 qt-misc-addon-will-be-installed-when-a = დამატების დაყენება პროფილის გახსნისას მოხდება.
 qt-misc-addons = დამატებები
+qt-misc-all-cards-notes-and-media-for = წაიშლება ყველა ბარათი, შენიშვნა და მედია ამ პროფილისათვის. დარწმუნებული ბრძანდებით?
+qt-misc-all-cards-notes-and-media-for2 = წაიშლება ყველა ბარათი, შენიშვნა და მედია პროფილისათვის "{ $name }". დარწმუნებული ბრძანდებით?
+qt-misc-anki-updatedanki-has-been-released = <h1>Anki განახლდა</h1> გამოვიდა Anki { $val }.<br><br>
+qt-misc-automatic-syncing-and-backups-have-been = მარქაფის აღდგენა წარმატებულია. ამჟამად ავტომატური სინქრონიზაცია და მარქაფები გამორთულია. მის ჩასართავად დახურეთ პროფილი ან გადატვირთეთ Anki.
 qt-misc-back-side-only = მხოლოდ უკანა მხარე
 qt-misc-backing-up = მარქაფი...
 qt-misc-browse = მოძებნა
@@ -16,6 +20,7 @@ qt-misc-deck-will-be-imported-when-a = დასტის შემოტან�
 qt-misc-empty-cards = ბარათების დაცარიელება...
 qt-misc-error-during-startup = გაშვებისას აღმოჩენილია შეცდომა: { $val }
 qt-misc-ignore-this-update = ამ განახლების იგნოი
+qt-misc-invalid-property-found-on-card-please = ბარათზე აღმოჩენილია არასწორი თვისება. გამოიყენეთ ხელსაწყოები>მონაცემთა ბაზის შემოწმება და თუ პრობლემა არ გაქრება, დაუკავშირდით მხარდაჭერის ვებგვერდს.
 qt-misc-loading = იტვირთება...
 qt-misc-manage = მართვა
 qt-misc-manage-note-types = შენიშვნის ტიპების მართვა
