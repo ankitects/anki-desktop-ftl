@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Anki est un logiciel de répétiti
 about-anki-is-licensed-under-the-agpl3 = Anki est sous licence AGPL3. Veuillez voir le fichier licence dans la distribution source pour plus d’informations.
 about-copied-to-clipboard = Copié dans le presse-papiers
 about-copy-debug-info = Copier les informations de débogage
+about-copyright = Copyright © Anki Software, LLC et contributeurs
 about-if-you-have-contributed-and-are = Si vous avez contribué mais n’apparaissez pas dans cette liste, veuillez nous contacter.
 about-version = Version { $val }
 about-visit-website = <a href='{ $val }'>Visiter le site internet</a>
