@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Anki دوستانە، ھەقسىز
 about-anki-is-licensed-under-the-agpl3 = Anki سىستېمىسى AGPL3 ئىجازىتىدە تارقىتىلىدۇ. تېخىمۇ كۆپ ئۇچۇرنى ئەسلى كودتىكى ئىجازەت ھۆججىتىدىن كۆرۈڭ.
 about-copied-to-clipboard = چاپلاش تاختىسىغا كۆچۈرۈلدى
 about-copy-debug-info = سازلاش ئۇچۇرىنى كۆچۈر
+about-copyright = نەشر ھوقۇقىغا ئىگە © Anki Software, LLC ۋە تۆھپىكارلار
 about-if-you-have-contributed-and-are = ئەگەر توھپە قوشۇپ تىزىمدا بولمىسا بىز بىلەن ئالاقىلىشىڭ.
 about-version = نەشرى { $val }
 about-visit-website = <a href='{ $val }'>تور بېكەت زىيارەت</a>
