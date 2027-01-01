@@ -1,17 +1,17 @@
 addons-possibly-involved = Quyidagi kengaytmalar daxldor bölişi mumkin: { $addons }
 addons-failed-to-load =
     Siz örnatgan kengaytmani yuklab bölmadi. Muammo davom etsa, Asboblar>Kengaytmalar menyusiga öting va kengaytmani öçirib qöying yoki öçirib taşlang.
-
+    
     '{ $name }'ni yuklayotganda:
     { $traceback }
 addons-failed-to-load2 =
     Quyidagi kengaytmalarni yuklab bölmadi:
     { $addons }
-
+    
     Ankiʼning uşbu versiyasida qöllab-quvvatlanişi uçun ularni yangilaş kerak bölişi mumkin. Yangilanişlar mavjudligini biliş uçun { addons-check-for-updates } tugmasini bosing.
-
+    
     Kengaytma muallifiga xabar yubormoqçi bölsangiz, maʼlumotlarni oliş uçun { about-copy-debug-info } tugmasidan foydalanişingiz mumkin.
-
+    
     Yangilaniş mavjud bölmagan kengaytmalar uçun uşbu xabar paydo bölişining oldini oliş uçun kengaytmani öçirib qöyişingiz yoki öçirib taşlaşingiz mumkin.
 addons-startup-failed = Kengaytmani işga tuşurib bölmadi
 # Shown in the add-on configuration screen (Tools>Add-ons>Config), in the title bar
@@ -70,8 +70,8 @@ addons-view-addon-page = Kengaytma sahifasini köriş
 addons-view-files = Fayllarni köriş
 addons-delete-the-numd-selected-addon =
     { $count ->
-        [one] Tanlangan { $count } ta kengaytma öçirilsinmi?
-       *[other] Tanlangan { $count } ta kengaytma öçirilsinmi?
+        [one] Tanlangan { $count } ta kengaytma öçirib taşlansinmi?
+       *[other] Tanlangan { $count } ta kengaytma öçirib taşlansinmi?
     }
 addons-choose-update-window-title = Kengaytmalarni yangilaş
 addons-choose-update-update-all = Barçasini yangilaş
