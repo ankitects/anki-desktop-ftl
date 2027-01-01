@@ -31,7 +31,7 @@ qt-misc-optimizing = Optimallaştirilmoqda...
 qt-misc-unable-to-record =
     Yozib bölmadi. Mikrofon ulanganligiga va Anki mikrofondan foydalanişga ruxsati borligiga işonç hosil qiling.
     Agar boşqa dasturlar mikrofoningizdan foydalanayotgan bölsa, ularni yopiş yordam berişi mumkin.
-
+    
     Asl xatolik: { $error }
 qt-misc-please-ensure-a-profile-is-open = Profil oçiq va Anki band emasligiga işonç hosil qiling, keyin qayta urinib köring.
 qt-misc-please-select-1-card = (1 karta tanlang)
@@ -50,7 +50,7 @@ qt-misc-study-deck = Dastani örganiş...
 qt-misc-sync = Sinxronlaş
 qt-misc-target-deck-ctrlandd = Dastani tanlaş (Ctrl+D)
 qt-misc-the-following-character-can-not-be = Quyidagi belgini işlatib bölmaydi: { $val }
-qt-misc-the-requested-change-will-require-a = Söralgan özgartiriş kolleksiyangizni keyingi sinxronlaşda maʼlumotlar bazasini töliq yuklaşni talab qiladi. Agar boşqa qurilmada hali sinxronlanmagan özgarişlar bölsa, ular yöqoladi. Davom ettirilsinmi?
+qt-misc-the-requested-change-will-require-a = Söralgan özgartiriş kolleksiyangizni keyingi sinxronlaşda maʼlumotlar bazasini töliq yuklab qöyişni talab qiladi. Agar boşqa qurilmada hali sinxronlanmagan özgarişlar bölsa, ular yöqoladi. Davom ettirilsinmi?
 qt-misc-there-must-be-at-least-one = Kamida bitta profil bölişi kerak.
 qt-misc-this-file-exists-are-you-sure = Bu fayl mavjud. Rostdan ham uning ustiga yozmoqçimisiz?
 qt-misc-unable-to-access-anki-media-folder = Anki media jildiga kirib bölmadi. Tizimingizning vaqtinçalik jildga ruxsatlar notöğri bölişi mumkin.
@@ -73,7 +73,6 @@ qt-misc-second =
 qt-misc-layout-auto-enabled = Moslaşuvçan maket yoqildi
 qt-misc-layout-vertical-enabled = Vertikal maket yoqildi
 qt-misc-layout-horizontal-enabled = Gorizontal maket yoqildi
-qt-misc-open-anki-launcher = Boşqa Anki versiyasiga özgartirilsinmi?
 
 ## deprecated- these strings will be removed in the future, and do not need
 ## to be translated
