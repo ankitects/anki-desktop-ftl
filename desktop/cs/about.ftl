@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Anki je přátelský, inteligentn�
 about-anki-is-licensed-under-the-agpl3 = Anki je licencováno pod licencí AGPL3. Více informací o licenci naleznete v distribuci zdrojového kódu.
 about-copied-to-clipboard = Zkopírováno do schránky
 about-copy-debug-info = Zkopírovat ladicí informace
+about-copyright = Autorská práva © Anki Software, LLC a přispěvatelé
 about-if-you-have-contributed-and-are = Pokud jste přispěli a nejste na seznamu, ozvěte se prosím.
 about-version = Verze { $val }
 about-visit-website = <a href='{ $val }'>Navštivte web</a>
