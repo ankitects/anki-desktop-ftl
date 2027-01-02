@@ -4,6 +4,7 @@ about-anki-is-a-friendly-intelligent-spaced = Το Anki είναι ένα φιλ
 about-anki-is-licensed-under-the-agpl3 = Το Anki αδειοδοτείται υπό την AGPL3 άδεια. Παρακαλώ δείτε το αρχείο της άδειας για περισσότερες πληροφορίες.
 about-copied-to-clipboard = Αντιγράφηκε στο πρόχειρο
 about-copy-debug-info = Αντιγραφή πληροφοριών Αποσφαλμάτωσης
+about-copyright = Πνευματικά δικαιώματα © Anki Software, LLC και συνεργάτες
 about-if-you-have-contributed-and-are = Αν έχετε συνεισφέρει και δεν είστε σε αυτή την λίστα, παρακαλώ επικοινωνήστε μαζί μας.
 about-version = Έκδοση { $val }
 about-visit-website = <a href='{ $val }'>Επισκεφτείτε τον ιστοχώρο</a>
